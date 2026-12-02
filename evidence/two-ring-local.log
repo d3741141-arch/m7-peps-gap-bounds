@@ -1,0 +1,9 @@
+exact dyadic isometry error 140490929855199/604462909807314587353088; polynomial error < 5.57919436e-07
+weight 0, dimension 1, negative 0, integer margin 11521665309605888
+weight 1, dimension 12, negative 1, integer margin 9064163305356000
+weight 2, dimension 66, negative 10, integer margin 5867995700019784
+weight 3, dimension 220, negative 45, integer margin 3513855076589246
+weight 4, dimension 495, negative 120, integer margin 1435889072478326
+weight 5, dimension 792, negative 210, integer margin 423741485818368
+weight 6, dimension 924, negative 252, integer margin 177383845266241
+PASS weighted two-ring gap > 239/10000

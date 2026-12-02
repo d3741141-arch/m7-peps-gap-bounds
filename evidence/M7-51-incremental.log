@@ -1,0 +1,399 @@
+RootedKP 0c89908d62a924ba25f096476c2287e659ab6002
+mathlib 5ed2965256430c3649e86755f9576b54eca72435
+Lean (version 4.34.0, arm64-apple-darwin24.6.0, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+Incremental verification of exact M7-51 release sources; M7-40 through M7-50 use the checked local object cache.
+Checking M7Boundary.DisjointLocalOperators sha256=4b59dade764855bb289d85b0e63c30f35da809f80f8556e57ac5b8576802326c
+Checking M7Boundary.PolymerPhysicalEndpoints sha256=4d3bd0681618b3dc219ac4715c66fe4e98e5112cd465267233463869906e96d0
+Checking M7Boundary.UncoloredPolymerSum sha256=c7a39bf5f2adca8d1b1ebfcd8421b5236ebb0da3f040cf1fd96ae3eb2ca06e40
+Checking M7GNS.FiniteMatrixIterates sha256=7abb9dc15f47c04d7b8b7429d295af469889cc7f8678f691784ddc2206d1795a
+Checking M7Boundary.SunPolymerActivities sha256=6693bdc2b31c983d0adadb8e9c8367ec5ed6c7f35812480f0febcad6c21f27db
+Checking M7GNS.FiniteTimeSequences sha256=bafe546a13ab209d85276e7ab33ee759b615b6b8f4c29bac3540fdbe3f22bef7
+Checking M7Boundary.SunLocalActivities sha256=4bd0622ea3437d27234dde72ab373b508300b2691e811fbdf03656797665087f
+Checking M7GNS.OpenMatrixTimeLimit sha256=114b41650e36173cd19d1b31ea2be4ee97c429bd333d54d7a6e5c61d2b0eecd0
+Checking M7GNS.PhysicalGapDynamics sha256=40c0b2ba195d148736208960d030d19b234d39389d8aa2ccd208cefc1ee3699f
+Checking M7Boundary.SunActivityEndpoints sha256=722b34193f0aff798c32765cb20b18c9cd14525f4a184cd59ffb2bdf0bb3f21e
+Checking M7Boundary.SunRelativeReindex sha256=abd46a295fb6157b95f9f66b9eb88361c76f364a4d32bd7ed0e02257ecd6ae90
+Checking M7GNS.NamedGapDynamics sha256=b869e1eb930a7520eb8e7878c2b9d0813427ac4fabb2ac6f339fb7f44e832a75
+Checking M7GNS.TorusCutoffInteraction sha256=7db63dc39078cdf1d906389300d7c0364d1dd51c141440f5df4ba44da4ea9850
+Checking M7Boundary.SunHeapOperators sha256=4b67701e354815c3c568ce11888479e87757579648f797697ae9bfab8adc9f98
+Checking M7GNS.PeriodicMatrixSeries sha256=0867bfd8b3a274645a338b8af2beb186596266dbcba7d35475beb1be70c2f40c
+Checking M7Boundary.SunHeapNorm sha256=07f7475bb2018b70c0573ecd3343acc76c37762f27878fa3be71c52e43863409
+Checking M7Region.SunRectangleSplit sha256=fcd22a9a3dddffe91c9627161c0a930d0b69a7c564b54bfa4d2203a2f0e839d7
+Checking M7Boundary.SunCutActivities sha256=a2e77143015d893c340522727f3d65854431b86b6510eb17a2ad2aca9fbb996b
+Checking M7Region.SunRectangleCutGeometry sha256=03d0a048613721dfe458e08c805bd7e26cd37a9474be4b84d7a1c9ed7b109e77
+Checking M7Boundary.SunRootedBound sha256=ba29249151d16b80e538c48c2e800f740ae8740b85834090a5d728213de02239
+Checking M7Region.SunCutCardinality sha256=64da00bfd063e9e5814d57745c4edf10d207da0d95186cf45b6f7f0bad5d3e9c
+Checking M7Region.SunRectangleAxes sha256=8a0c10fb8bf40a9e7ef6f73bfcf51fe0ef4e4bda18d239953138d814df51e226
+Checking M7Region.SunPackedSplits sha256=d1bbf51b257bb5e8000aec4c0bc865638ac6d7ce72e49e651ccf6a1f219e4412
+Checking M7GNS.SunSplitSets sha256=dabcc103642311181ea10331e6f594aff11e8d516f6442bb61290ec4fc46cec4
+Checking M7SquareCut.GroundSpectralOrder sha256=e7809fe180cb20f83ce3c0acf3da4d96949d0cdcb42cc3a190b2bbb547c57773
+Checking M7Region.SunScaleRetention sha256=2560c3f64004bf54b1176a312cbdd79cc42a763bcf998182999da562a5fa21ec
+Checking M7SquareCut.PhysicalOverlapWings sha256=c5954a8f0c32639ef876f2aa36b319db894fd168245867da3b876dc722426ac3
+Checking M7GNS.SunLiftMatrix sha256=94ee3dcd1d0455d55db091bc6dd883d2272963689268e90a25eef25246339ff8
+Checking M7GNS.SunLiftSpectral sha256=3bac6d98696ab8c821a58ecf4cb309bc7b64cee640684ee1e45be796b564e939
+Checking M7SquareCut.OverlapPinGeometry sha256=833e228d7fef2b4cb9f7b34ff18c692b1b48d5aac160d22dce685a50e068e617
+Checking M7SquareCut.PhysicalWingLabels sha256=d649327af2ac8e848c9a5daa22fe5dd7755d4b13fa4344e9d165de5b63c60d9a
+Checking M7GNS.SunLiftGround sha256=122abbc819f81515011dc7124dfb2a0d03c0e5a303a94e8a185beac7a7815fae
+Checking M7SquareCut.RestrictMatched sha256=32ad258d6838f94f6758c3eb5a75bd397cfc9fd960d31c9477029ebba5226a21
+Checking M7GNS.SunLiftCover sha256=df60bbd9d4ed4a5df61d8dd9c1bca4b6250b3742ee85c6fe4eb1af2e87f44d4f
+Checking M7SquareCut.SelfStripMetric sha256=f034a222deadf00e04b9e4824f5727ebe652037df709a0c97937a6614a9ca558
+Checking M7SquareCut.SidePartitionPositive sha256=b01331b4529fd022120a489614250aac6dc228c7c883c2f6de1a490fa10c7031
+Checking M7SquareCut.SplitOverlapPins sha256=eb13ebe09ec5c889922c01e0b38e5069d7ec91f24222aaf31580d565e3602e63
+Checking M7SquareCut.WingTensorEnergy sha256=814aaba90990260eb4a4d68bf174950611e47df3e152278913603b466e2a557e
+Checking M7TorusCert.RingFiveLabels sha256=645b6f0752b4d81b7507fa70fe03f3662ff80d611e4bc081bc6ee2df0c5017d9
+Checking M7SquareCut.RectangularMarginalMetric sha256=e4b9f11e07a55c45fecece0d812c15a765f3a6607ad10b31c0d2b68c63464e27
+Checking M7SquareCut.HorizontalRectangleAngle sha256=dcbf9f35f4258fad211f77850b387f1ed59a86af1a0e2171ef738847256cb4c8
+Checking M7SquareCut.AxisPhysical sha256=8c3b1c10d3e14a42451400226ac2a85f421bb6cd55b2c531dd64584b3b278df5
+Checking M7SquareCut.RectangleRate sha256=14681bbc81de87bbe9c32cf99375b2bf79da737c5db5d41aafb9381a54ebd099
+Checking M7SquareCut.VerticalProjector sha256=d5b80552e7a71cd225a8a5f68e4123819cc4c47f341eff45f51391c8c7a715b3
+Checking M7SquareCut.HorizontalScaleGap sha256=76e0ac2d45bf4834bd1b8c0459c299cc595fac8e28789b041a265867f34ea21c
+Checking M7SquareCut.RectangleRetention sha256=7b8be85f3180b33a1ff0f41124ba31a097d22fb9b7a94c879b684ce22e4cf4bd
+Checking M7SquareCut.VerticalAngle sha256=93ef6d6c518919648b2a17ee3ace2269184918676f399a754ec9b81c3d250cda
+Checking M7SquareCut.RectangleGapInduction sha256=4eb32160d92829a01afb23706281acd6b4d9c149e1afe323a430a3e63c70c8ca
+Checking M7TorusCert.RingFiveCongruenceFramework sha256=c6bba29e119c3d82f3745541ed821573a90ad113c98dd01c9f26a69ba93c8063
+Checking M7SquareCut.VerticalScaleGap sha256=e2a3b6b6965ad9e43e76fa2adaabeb9280ba706c1c32dea3e0ec8e4d88a65fd3
+Checking M7TorusCert.RingPolarizedRaw sha256=851ddf23434b995c66fb7ad36db263b444dd2cd1a1646181d9a37c6c279fd382
+Checking M7SquareCut.KastoryanoRectangles sha256=46466d2491ec4156e6f919e9deaef2e7a0a172f201ec752e1fe244d56a75748a
+Checking M7TorusCert.RingResidualSpinFlip sha256=cfd4c5ffb64131c23bb9b31e032ac19284c6eb34a748d5b0ec2af0fbe61285e2
+Checking M7TorusCert.RingPolarizedData sha256=5d37fd1219f9907cbb6b1d752769b8a1cf2aca5c3a30653fb680d1cebb0b669e
+Checking M7TorusCert.RingReversePolarizedRaw sha256=1ecb86b881009e1e3040f22c0ecc5ef23883050e5d6a46624e33b9901e421211
+Checking M7TorusCert.BridgePolarizedCertificate sha256=1e4fd1dbc8ea8b56579f9340af25c1f88739781d8d791282a01db747071dcae7
+Checking M7TorusCert.ThreeRingPolarizedGram sha256=05cb1a12db2eba937149146bba5f7116ea0e00aee605b1a51f82490667fca197
+Checking M7TorusCert.RingReversePolarizedData sha256=6dcd254c227c6401525dc685b70a6cfd3d044f014b25261bd9bbc6630960b72c
+Checking M7TorusCert.BridgeReversePolarizedCertificate sha256=53cbd495cb12ed992480f02547fe7e6707f66e7409171347157853b590c347e3
+Checking M7TorusCert.ThreeRingPolarizedGround sha256=5dd9302aef312a171f4b0d0914a0545972e616057b8547762fcc6aac6ce5741c
+Checking M7TorusCert.BridgePolarizedTwoDirections sha256=c63ef350499c24955f4eef6f334075c64fe9e74d95534a29d61f07b337e96d9c
+After trimming trailing whitespace in SunLiftMatrix, recompiled it and SunLiftSpectral, SunLiftGround and SunLiftCover, and reran the complete recursive audit for the release.
+M7Lean.SquareSiteCouplings.potts_open_rectangle_kastoryano_gap {x y : ℤ} {n h : ℕ} {β : ℝ}
+  (J : M7Lean.SquareSiteCouplings (M7Lean.squareRectangle x y n h) β) (hβ : 0 ≤ β) (hsmall : β ≤ 1 / 12) {u : ℝ}
+  (hu : u ∈ spectrum ℝ (J.localTensorParent M7Lean.Couplings.pottsShape (1 / 2))) (hu₀ : 0 < u) : 3 / 1280 < u
+M7Lean.SquareSiteCouplings.clock_open_rectangle_kastoryano_gap {x y : ℤ} {n h : ℕ} {β : ℝ}
+  (J : M7Lean.SquareSiteCouplings (M7Lean.squareRectangle x y n h) β) (hβ : 0 ≤ β) (hsmall : β ≤ 1 / 12) {u : ℝ}
+  (hu : u ∈ spectrum ℝ (J.localTensorParent M7Lean.Couplings.clockShape 0)) (hu₀ : 0 < u) : 3 / 1280 < u
+M7Lean.SquareSiteCouplings.kastoryano_rectangle_gap.{u_1} {x y : ℤ} {n h : ℕ} {β : ℝ} {S : Type u_1} [Fintype S]
+  [DecidableEq S] [Nonempty S] (J : M7Lean.SquareSiteCouplings (M7Lean.squareRectangle x y n h) β)
+  (hq : Fintype.card S ≤ 6) (hβ : 0 ≤ β) (hsmall : β ≤ 1 / 12) (shape : S → S → ℝ) (shift : ℝ)
+  (hsym : ∀ (a b : S), shape a b = shape b a) (hw : ∀ (a b : S), |shape a b| ≤ 1 / 2) {u : ℝ}
+  (hu : u ∈ spectrum ℝ (J.localTensorParent shape shift)) (hu₀ : 0 < u) : 243 / 102400 ≤ u
+M7Lean.classicalScaleProduct_uniform (m : ℕ) :
+  243 / 102400 ≤ 3 / 4 * (∏ j ∈ Finset.range (4 * m), M7Lean.classicalScaleFactor j) ^ 2
+M7Lean.sunQSplit_center_leaf_iff (F : RootedKP.Honeycomb.Rectangle) (u ℓ : ℤ) (hℓ : 2 ≤ ℓ) (hu : F.qmin ≤ u)
+  (hv : u + 4 * ℓ ≤ F.qmax) (s : ℕ) (a : RootedKP.Honeycomb.Vertex) (ha : 3 * (u + ℓ) ≤ M7Lean.sunTripleQ a)
+  (hb : M7Lean.sunTripleQ a ≤ 3 * (u + 3 * ℓ)) :
+  RootedKP.Honeycomb.Leaf F s a ↔ RootedKP.Honeycomb.Leaf (M7Lean.Rectangle.qInterval F u (u + 4 * ℓ) ⋯) s a
+M7Lean.sunQSplit_edges_inter (F : RootedKP.Honeycomb.Rectangle) (u v : ℤ) (hu : F.qmin ≤ u) (huv : u + 2 ≤ v)
+  (hv : v ≤ F.qmax) (s : ℕ) :
+  RootedKP.AKLT.sunEdges (M7Lean.Rectangle.qInterval F F.qmin v ⋯) s ∩
+      RootedKP.AKLT.sunEdges (M7Lean.Rectangle.qInterval F u F.qmax ⋯) s =
+    RootedKP.AKLT.sunEdges (M7Lean.Rectangle.qInterval F u v ⋯) s
+M7Lean.GNS.sunLift_actual (F : RootedKP.Honeycomb.Rectangle) {t : Finset M7Lean.GNS.HoneycombSite}
+  (h : M7Lean.GNS.honeycombSunRegion F 200 ⊆ t) :
+  (M7Lean.GNS.extendStarAlg h) (M7Lean.GNS.honeycombSunMatrix F) =
+    M7Lean.GNS.honeycombAKLT.cutoffMatrix t (M7Lean.GNS.honeycombSunCut F 200)
+M7Lean.normalizedSunGram_operatorPolymerSum (F : RootedKP.Honeycomb.Rectangle)
+  (c : M7Lean.SunEdge F RootedKP.AKLT.haloRadius → ℝ) :
+  (fun p q => ↑(M7Lean.normalizedSunInterpolatedGram F RootedKP.AKLT.haloRadius c p q)) =
+    ↑(M7Lean.sunPauliNormalization F) • ∑ S, M7Lean.actualSunCompatibleProduct S c
+M7Lean.twoRingAllUpSchur_pos : 0 < M7Lean.twoRingSchurCertificateMatrix M7Lean.twoRingAllUp M7Lean.twoRingAllUp
+M7Lean.twoRingAllDownSchur_pos : 0 < M7Lean.twoRingSchurCertificateMatrix M7Lean.twoRingAllDown M7Lean.twoRingAllDown
+M7Lean.GNS.SquareLatticeCouplings.potts_physical_gap_dynamics {β : ℝ} (J : M7Lean.GNS.SquareLatticeCouplings β)
+  (hβ : 0 ≤ β) (hc : β ≤ 1 / 12) :
+  (J.pottsInteraction hβ).HasPhysicalGapDynamics M7Lean.GNS.squareBoxForLimit
+    (fun n => (J.pottsInteraction hβ).finiteHamiltonian (M7Lean.GNS.squareBoxForLimit n)) (3 / 4)
+M7Lean.GNS.SquareLatticeCouplings.clock_physical_gap_dynamics {β : ℝ} (J : M7Lean.GNS.SquareLatticeCouplings β)
+  (hβ : 0 ≤ β) (hc : β ≤ 1 / 12) :
+  (J.clockInteraction hβ).HasPhysicalGapDynamics M7Lean.GNS.squareBoxForLimit
+    (fun n => (J.clockInteraction hβ).finiteHamiltonian (M7Lean.GNS.squareBoxForLimit n)) (3 / 4)
+'M7Lean.squareSplitLeft_inner_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareSplitRight_inner_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareSplitWing_left_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareSplitWing_right_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareMatchingPhysical_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareLeg_edge_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareSplitWing_left_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareSplitWing_right_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.wingTensorEnergy_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.rectangle_exteriorTensorEnergy_wings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.squareRestrictMatchingPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.squareMatchedMarginal_eq_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.squareOverlap_leftPin_exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareOverlap_rightPin_exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareMatchedPins_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareSplitOverlap_left_sidePinsAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareSplitOverlap_right_sidePinsAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareSplitOverlap_transverse_pins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.squareSelfStripMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.sidePartitionFactor_sum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.rectangularMarginalMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.horizontalRectangle_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.classicalLength_upper_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.rectangleAngle_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.horizontalScale_gap_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.axisSwap_localJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.axisSwap_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareAxis_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareAxis_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareAxis_bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.verticalReindex_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.verticalHermitianProjectors_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareAxisSubset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareAxis_bell_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareAxis_fixed_bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.verticalReindex_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.verticalReindex_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.squareAxis_parent_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.axisSwap_energy_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.axisSwap_child_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.verticalLp_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.verticalLp_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.verticalLp_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.vertical_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.axisPull_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.axis_horizontal_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.vertical_angle_region_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.verticalRectangle_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.verticalScale_gap_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.classicalScaleFactor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.classicalScaleProduct_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.classicalScaleProduct_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.classicalLength_cofinal_grouped' depends on axioms: [propext, Quot.sound]
+'M7Lean.classicalScaleProduct_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.classicalScaleFactor_mul_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.realProjection_complement_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.realGroundProjection_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.squareGroundProjection_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.squareGroundProjection_order_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.classicalRectangleGapAt_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.classicalRectangleGapAt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.physicalGapOrder_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.squareGapOrder_at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.squareUniformOrder_of_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.kastoryano_rectangle_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.SquareSiteCouplings.potts_open_rectangle_kastoryano_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.SquareSiteCouplings.clock_open_rectangle_kastoryano_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.sunQSplit_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_core_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_left_only_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_right_only_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunVertexQ_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunAdjacent_iff_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_edges_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_edges_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunTripleQ_near_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunTripleQ_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_left_only_adj_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_right_only_adj_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_adj_in_inner_slab_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_center_adj_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSplit_center_leaf_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunVertexQ_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQSeparate_edges_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunSwapQR_adj_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunSwapQR_core_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunSwapQR_sunAdj_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunRSplit_edges_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunRSplit_edges_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunRSeparate_edges_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunAxisMin_le_max' does not depend on any axioms
+'M7Lean.sunAxisSpan_cast' depends on axioms: [propext]
+'M7Lean.sunAxisInterval_same' does not depend on any axioms
+'M7Lean.sunAxisInterval_other' does not depend on any axioms
+'M7Lean.sunAxisInterval_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunAxisInterval_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunAxisSeparate_edges_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.honeycombSunRegion_subset_of_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.honeycombSunCut_union_of_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.honeycombSunCut_inter_of_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.honeycombSunCut_disjoint_of_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_actual_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunRealKernelProjection_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunRealKernelProjection_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunRealKernelProjection_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunRealKernelProjection_gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunGroundProjection_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunGroundProjection_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunGroundProjection_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunGroundProjection_gap_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_groundProjection_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_groundProjection_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_groundProjection_gap_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunComplex_mulVec_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunComplex_mulVec_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunComplex_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunGroundProjection_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_ground_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_cutoff_kernel_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_absorbs_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_cutoff_kernel_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.sunLift_common_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.LocalInteraction.physicalGapDynamics_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.SquareLatticeCouplings.potts_physical_gap_dynamics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.GNS.SquareLatticeCouplings.clock_physical_gap_dynamics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.GNS.SunHoneycombGNSLimit.toPhysicalGapDynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.PeriodicHoneycombGNSLimit.toPhysicalGapDynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.honeycomb_sun_physical_gap_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.honeycomb_periodic_physical_gap_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.embedFiniteMatrix_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.embedFiniteMatrix_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.embedFiniteMatrix_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.LocalInteraction.cutoffTime_eq_finiteMatrixTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.LocalInteraction.tendsto_finiteMatrixTime_of_cofinal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.GNS.honeycombSunCut_tendsto_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.tendsto_honeycombSunMatrixTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.LocalInteraction.internalEdges_tendsto_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.LocalInteraction.tendsto_openMatrixTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.SquareLatticeCouplings.tendsto_squarePhysicalMatrixTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.GNS.LocalInteraction.eventually_iterate_matrixCommutator_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'M7Lean.GNS.eventually_torusMatrix_iterate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.torusCutoffInteraction_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.torusCutoffInteraction_support_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.torusCutoffInteraction_term_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.torusCutoffInteraction_incident_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.torusMatrix_eq_cutoffInteraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.LocalInteraction.iterate_matrixCutoff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.torusMatrixTime_eq_wrappedCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.GNS.tendsto_torusMatrixTime_localSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunPauliNormalization_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.coloredPolymerFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.normalizedSunGram_uncoloredPolymerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerSunSupport_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerSunPathStart_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerSunPathFinish_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerSunPathStart_ne_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerSunColorProduct_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerSunColorProduct_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.uncoloredPolymerEntry_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.uncoloredPolymerEntry_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.spectatorDelta_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.extendLocalKernel_mul_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.extendLocalKernel_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunSiteVacuum_eq_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.untouchedSunSiteProduct_eq_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunSiteColor_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.uncoloredPolymerEntry_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.list_localKernel_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunCompatibleProduct_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.normalizedSunGram_operatorPolymerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerSunPath_endpoints_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerSunPath_noncore_eq_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerSunPath_spectatorDelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunTwoLeaf_symm_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunTwoLeaf_spectator_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPathActivity_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPathActivity_relativeNorm_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunLoopActivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.matrixReindexStar_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.boundaryRelativeNorm_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPathActivity_relativeNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.boundaryRelativeNorm_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.orderedList_product_eq' depends on axioms: [propext, Quot.sound]
+'M7Lean.heapOrderEnumeration_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.heapOrderEnumeration_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.heapOrderEnumeration_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.finiteHeapOperator_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.finiteHeapOperator_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.heapOperator_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPolymerActivity_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunRestorationProduct_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.boundaryRelativeNorm_scalar_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPolymerActivity_relativeNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.boundaryRelativeNorm_list_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polymerBaseWeight_le_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunHeapOperator_relativeNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunPolymerCutProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.uncoloredPolymerEntry_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPolymerActivity_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPolymerCut_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPathActivity_relativeNorm_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPolymerActivity_relativeNorm_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.boundaryRelativeNorm_real_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunPolymerCutDerivative_relativeNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunPolymerCutOrder_eq_cutMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ringBitsFlip_involutive' depends on axioms: [propext, Quot.sound]
+'M7Lean.ringDownBits_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ringGram_residual_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ringEndpointForm_residual_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ringCertificateGram_inv_residual_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.threeRingIntegerGram_eq_physical_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polarizedBridgeGram_first_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polarizedBridgeGram_second_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polarizedBridgeGram_distance_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polarizedBridgeGram_distance_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polarizedBridgeGram_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.firstPolarizedPatchGround_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.secondPolarizedPatchGround_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ring_eq_allUp_of_weight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRing_eq_allUp_of_weight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ringAllUpGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ringAllUpEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllUpBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllUpCertificateMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllUpCertificateBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllUpCertificateMetricInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllUpCertificateBridgeSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllUpSchur_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllUpSchur_row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllUpSchur_col_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllUpSchur_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ring_eq_allDown_of_weight_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRing_eq_allDown_of_weight_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ringAllDownGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.ringAllDownEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllDownBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllDownCertificateMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllDownCertificateBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllDownCertificateMetricInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllDownCertificateBridgeSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllDownSchur_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllDownSchur_row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllDownSchur_col_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.twoRingAllDownSchur_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polarizedSchurIndex_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.polarizedSchurRestriction_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.fiveDownConfig_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.fiveDownConfig_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.fiveDownLabel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.fiveDownLabel_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.fiveSparseAction_eq_matrixProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.fiveDownShift_posDef_of_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.akltLength_upper_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunScale_angle_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunScaleFactor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunScaleProduct_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunCrossesQ_edge_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunVertexR_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunQCutEdges_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.actualSunRootedDerivative_relativeNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunRootedMajorant_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunRootedTransformed_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunRootedSeries_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunRootedMajorant_tsum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M7Lean.sunRootedSeries_relativeNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS incremental M7-51: 61 new proof modules, 272 new recursive axiom reports, standard axioms only

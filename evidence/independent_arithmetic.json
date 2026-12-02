@@ -1,0 +1,179 @@
+{
+  "spin32_pair_projection": {
+    "method": "angular momentum total-J polynomial, converted to monomial basis",
+    "idempotent": true,
+    "self_adjoint_in_physical_basis": true,
+    "rank": 7,
+    "monomial_denominator_lcm": 20,
+    "weighted_hermiticity": true
+  },
+  "N": 1972548050,
+  "thirtyN": 59176441500,
+  "seed_retention": "81/26843545600",
+  "first_error": "50069713815/1099511627776",
+  "square_recursion_gap": "243/102400",
+  "torus_multiplier": "3/20",
+  "torus_conditional_gap": "717/200000",
+  "scales": [
+    {
+      "level": 1,
+      "L_prev": 31000,
+      "L": 33500,
+      "s": 1,
+      "width": 28000,
+      "D": 28500
+    },
+    {
+      "level": 2,
+      "L_prev": 33500,
+      "L": 36500,
+      "s": 1,
+      "width": 30000,
+      "D": 30500
+    },
+    {
+      "level": 3,
+      "L_prev": 36500,
+      "L": 40500,
+      "s": 1,
+      "width": 32000,
+      "D": 32500
+    },
+    {
+      "level": 4,
+      "L_prev": 40500,
+      "L": 46500,
+      "s": 1,
+      "width": 34000,
+      "D": 34500
+    },
+    {
+      "level": 5,
+      "L_prev": 46500,
+      "L": 56500,
+      "s": 1,
+      "width": 36000,
+      "D": 36500
+    },
+    {
+      "level": 6,
+      "L_prev": 56500,
+      "L": 74500,
+      "s": 1,
+      "width": 38000,
+      "D": 38500
+    },
+    {
+      "level": 7,
+      "L_prev": 74500,
+      "L": 99333,
+      "s": 1,
+      "width": 40000,
+      "D": 40500
+    },
+    {
+      "level": 8,
+      "L_prev": 99333,
+      "L": 132444,
+      "s": 1,
+      "width": 42000,
+      "D": 42500
+    },
+    {
+      "level": 9,
+      "L_prev": 132444,
+      "L": 176592,
+      "s": 1,
+      "width": 44000,
+      "D": 44500
+    },
+    {
+      "level": 10,
+      "L_prev": 176592,
+      "L": 235456,
+      "s": 1,
+      "width": 46000,
+      "D": 46500
+    },
+    {
+      "level": 11,
+      "L_prev": 235456,
+      "L": 276912,
+      "s": 4,
+      "width": 48000,
+      "D": 194000
+    },
+    {
+      "level": 12,
+      "L_prev": 276912,
+      "L": 351824,
+      "s": 4,
+      "width": 50000,
+      "D": 202000
+    },
+    {
+      "level": 13,
+      "L_prev": 351824,
+      "L": 469098,
+      "s": 4,
+      "width": 52000,
+      "D": 210000
+    },
+    {
+      "level": 14,
+      "L_prev": 469098,
+      "L": 625464,
+      "s": 4,
+      "width": 54000,
+      "D": 218000
+    },
+    {
+      "level": 15,
+      "L_prev": 625464,
+      "L": 742428,
+      "s": 9,
+      "width": 56000,
+      "D": 508500
+    },
+    {
+      "level": 16,
+      "L_prev": 742428,
+      "L": 958356,
+      "s": 9,
+      "width": 58000,
+      "D": 526500
+    },
+    {
+      "level": 17,
+      "L_prev": 958356,
+      "L": 1277808,
+      "s": 9,
+      "width": 60000,
+      "D": 544500
+    },
+    {
+      "level": 18,
+      "L_prev": 1277808,
+      "L": 1703744,
+      "s": 9,
+      "width": 62000,
+      "D": 562500
+    },
+    {
+      "level": 19,
+      "L_prev": 1703744,
+      "L": 2271658,
+      "s": 16,
+      "width": 64000,
+      "D": 1032000
+    },
+    {
+      "level": 20,
+      "L_prev": 2271658,
+      "L": 3028877,
+      "s": 16,
+      "width": 66000,
+      "D": 1064000
+    }
+  ]
+}

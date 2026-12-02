@@ -1,0 +1,15 @@
+k=0 dimension=1 negative=0 scale=stored exact_min_margin=41480100000000
+k=1 dimension=6 negative=0 scale=stored exact_min_margin=8964578837448
+k=2 dimension=21 negative=0 scale=stored exact_min_margin=1636379090352
+k=3 dimension=56 negative=0 scale=stored exact_min_margin=272255403960
+k=4 dimension=120 negative=0 scale=stored exact_min_margin=48327288741
+k=5 dimension=216 negative=0 scale=stored exact_min_margin=7181597784
+k=6 dimension=336 negative=1 scale=stored exact_min_margin=11026655952
+k=7 dimension=456 negative=6 scale=stored exact_min_margin=241350944738
+k=8 dimension=546 negative=15 scale=stored exact_min_margin=9704334774
+k=9 dimension=580 negative=20 scale=stored exact_min_margin=301867725132
+bulk target=1/1000, required patch gap=523/3750 = 0.139466666667
+bulk target=3/500, required patch gap=1174/8125 = 0.144492307692
+bulk target=323/50000, required patch gap=27179/187500 = 0.144954666667
+bulk target=1/100, required patch gap=724/4875 = 0.148512820513
+All sectors certified: exactly 64 eigenvalues below 31/100. Ground dimension 64 by singlet polynomial divisibility. Gap > 31/100.
