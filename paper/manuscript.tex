@@ -1,0 +1,179 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor,hyperref}
+\hypersetup{pdftitle={Explicit spectral gap bounds from PEPS boundary response},colorlinks=true,linkcolor=blue!40!black,citecolor=blue!40!black,urlcolor=blue!40!black}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\gap}{\operatorname{gap}}
+\newcommand{\id}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\title{Explicit spectral gap bounds from PEPS boundary response\\[3pt]\large Square-lattice edge models and the hexagonal AKLT model}
+\author{Daegeon Kang\\{\small Project coordinator}}
+\date{Research draft for independent review \(\cdot\) 2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give explicit, volume-independent lower bounds on the positive spectrum of three projected entangled pair state (PEPS) parent Hamiltonians. For a three-state Potts and a six-state clock interaction on the edges of a square lattice, a bound of \(1/12\) on each coupling gives a gap of at least \(3/4\) by comparison with single-edge heat-bath dynamics. On open rectangles, a cut interpolation and a two-direction spectral gap recursion give \(243/102400\) by the boundary-response method. For the spin-\(3/2\) hexagonal Affleck--Kennedy--Lieb--Tasaki (AKLT) Hamiltonian, we specialize Kastoryano's boundary estimate to the radius-200 family of open regions and compute a finite-volume seed and the loss in the recursion. The resulting lower bound is strictly greater than \(2^{-(29+36\,4^{1972548050})}\) for both index spans at least 406. It also bounds the gap in a selected infinite-volume ground-state representation. A separate periodic estimate and the status of its local certificates are given in the appendix.
+\end{abstract}
+
+\section{Introduction}
+For a frustration-free Hamiltonian, comparison of the ground spaces on overlapping regions turns a local geometric estimate into a spectral gap bound. Kastoryano and Lucia give a recursive formulation \cite[Sec.~4]{KL}. For PEPS, Kastoryano, Lucia and P\'erez-Garc\'ia relate the overlap of physical ground-space projectors to approximate factorization of virtual boundary states \cite[Secs.~II.C and III.A]{KLP}. Kastoryano subsequently controls this factorization by the response to restoring bonds across a cut. His proof establishes positivity of the hexagonal AKLT gap on a specified family of open regions \cite[Sec.~5 and App.~A]{K26}.
+
+Kastoryano also treats an Ising PEPS by a classical mixing argument \cite[Sec.~4]{K26}. Here we compute a gap constant from the hexagonal construction and give the classical influence and scale estimates for two other tensors. The square-lattice construction has a classical Gibbs measure on \emph{edge} labels. Thus the interaction graph of the classical variables is the line graph of the square lattice. Coherent Gibbs states and their PEPS representation have a longer history \cite[pp.~1--2]{VWPC}. Our bounds refer to the particular two-site orthogonal projectors defined below. For hexagonal AKLT the quoted prior periodic bounds of Pomata and Wei and of Lemm, Sandvik and Wang use different local comparisons \cite[Secs.~IV--VI]{PW}\cite[Eq.~(7)]{LSW}. Boundary conditions are included in each statement.
+
+\section{Parent Hamiltonians and gap recursion}\label{s:rec}
+On a finite region \(R\), let \(\Gamma_R\) denote the map from the virtual boundary degrees of freedom to the physical spins. Its boundary state is the unnormalized positive operator \(\rho_R=\Gamma_R^*\Gamma_R\), restricted to effective boundary coordinates when necessary. Write \(P_R\) for the orthogonal projector onto \(\ker H_R\). We establish \(\ker H_R=\ran\Gamma_R\) for the regions used below. Operators on subregions are extended by the identity. The finite-volume gap assertion means
+\[
+       H_R\ \geq\ g(I-P_R),
+\]
+or equivalently that each strictly positive eigenvalue of \(H_R\) is at least \(g\). Each physical bond projector has coefficient one. We write \(AB\) and \(BC\) for two overlapping regions, \(B\) for their intersection and \(ABC\) for their union. The cosine of the Friedrichs angle between the ground spaces of \(U\) and \(V\) is \(\norm{P_U P_V-P_R}\), where \(R=U\cup V\) and the common ground space is \(\ker H_R\).
+
+\begin{lemma}[Overlapping regions]\label{l:over}
+Suppose two children \(U,V\) cover all interactions of \(R\) and their terms coincide on common bonds. Let both gaps be at least \(g\), and put \(d=\norm{P_U P_V-P_R}<1\). Then \(H_U+H_V\geq g(1-d)(I-P_R)\). If there are \(s\) such decompositions with pairwise disjoint sets of duplicated bonds and the same bounds, the gap of \(R\) is at least \(g(1-d)/(1+1/s)\).
+\end{lemma}
+\begin{proof}
+Frustration freeness identifies the intersection of the two kernels with \(\ker H_R\). On its orthogonal complement the sum of the complementary projectors is bounded below by \(1-d\): the off-diagonal block of the Gram matrix for the addition map from the two reduced ground spaces has norm \(d\). Equivalently the sum of their projectors has norm at most \(1+d\). Apply the two child gap inequalities. The sum of all \(s\) pairs of Hamiltonians is bounded above by \((s+1)H_R\), by counting each positive term. Division proves the claim. This is the overlap estimate underlying \cite[Lemma~14 and Theorem~15]{KL}.
+\end{proof}
+
+\paragraph{Comparison of metrics.}
+Compress to the ground space of the overlap and pull the two child spaces back to boundary coordinates. Suppose the metric \(\rho\) there satisfies \(e^{-d}\sigma\leq\rho\leq e^d\sigma\), where the two ground-space projectors commute in the reference metric \(\sigma\). In the quotient by their intersection the subspaces are \(\sigma\)-orthogonal. The estimates on the metrics descend by taking the minimum norm in each coset. For \(\rho\)-unit vectors \(u,v\) in those subspaces choose the phase of \(v\) so that \(c=\langle u,v\rangle_\rho\geq0\). The \(\sigma\)-norms of \(u+v\) and \(u-v\) coincide, so \((1+c)/(1-c)\leq e^{2d}\). Hence the physical projector overlap is at most \(\tanh d\leq d\). All uses below identify the reference metric and the relevant subspaces.
+
+\section{Potts and clock interactions on square-lattice edges}\label{s:square}
+At a site \(v\) take four \(q\)-state registers, one for each incident half-edge, including those pointing out of an open region. On an internal edge put \(q^{-1/2}\sum_a|a,a\rangle\). For a register assignment \(x\) the site tensor is the invertible diagonal map
+\[
+ A_v|x\rangle=\exp\!\left[\tfrac12\sum_{i<j}J_{v,ij}\,w(x_i,x_j)\right]|x\rangle .
+\]
+Take \(2\leq q\leq6\) and a symmetric real function \(w\) of oscillation at most one. Subtracting the midpoint of its range gives a function bounded by \(1/2\) in absolute value. This changes each site tensor only by a scalar and preserves the regional projectors. Our two examples are \(q=3,\ w(a,b)={\bf1}_{a=b}\), or \(q=6,\ w(a,b)=\tfrac12\cos(2\pi(a-b)/6)\), with labels in \(\mathbb Z/q\mathbb Z\). Real, position-dependent couplings of either sign are allowed. The local physical space has dimension \(q^4\). Write \(Q_e\) for the projector orthogonal to the image of the two-site map on edge \(e\), with all other legs free, and set \(H_R=\sum_{e\subset R}Q_e\).
+
+\begin{theorem}\label{t:square}
+If \(\max_{v,i<j}|J_{v,ij}|\leq\beta\leq1/12\), the finite-volume gap is at least \(3/4\) on open rectangles with an internal bond and on square tori with both periods at least three. On open rectangles the boundary-response recursion yields the uniform bound \(243/102400\).
+\end{theorem}
+
+\subsection{Ground space and heat-bath dynamics}
+Applying the inverse site filters to the common kernel leaves one independent Bell-pair constraint per internal bond. This proves the regional image identity, with free outer registers in open volumes. In the physical basis each \(Q_e\) preserves exterior labels and the pattern of bonds whose endpoint labels disagree. On the subspace with a mismatch at \(e\), \(Q_e=I\). Every sector with a mismatch therefore has energy at least one.
+
+In a matched sector fix the outer labels. A configuration has one variable per internal edge and probability \(\mu(x)\) proportional to \(\exp(\sum_{v,i<j}J_{v,ij}w(x_i,x_j))\). Given all other variables the two-site ground vector on edge \(e\) has amplitudes proportional to the square roots of its conditional probabilities. The isometry \(f\mapsto\sqrt{\mu}\,f\) consequently identifies \(H_R\) with \(\sum_e(I-E_e)\), where \(E_e\) is conditional expectation given all variables except \(e\).
+
+Changing one neighboring edge changes the conditional log weight by a function of oscillation at most \(2\beta\). Indeed each pair potential has oscillation at most \(\beta\). Interpolate the conditional laws by exponential tilting with the log-weight difference \(b\). For an event \(D\), the derivative is \(\operatorname{Cov}({\bf1}_D,b)\) with magnitude at most \(\operatorname{osc}(b)\mu(D)(1-\mu(D))\). Integration gives a total variation influence of at most \(\beta/2\) per neighbor. Each edge has at most six neighbors, hence both row and column sums are bounded by \(\alpha=3\beta\leq1/4\). If \(M\) is the number of internal edges, a common random update of two configurations initially differing at one edge contracts their expected Hamming distance to at most \(1-(1-\alpha)/M\), using maximal coupling. Joining configurations by single-coordinate changes gives the same contraction of Lipschitz seminorms for the random-scan operator \(I-H_R/M\). A nonconstant eigenfunction has nonzero seminorm, so the positive spectrum of \(H_R\) is at least \(1-\alpha\). This proves the first assertion. Wu's heat-bath spectral gap estimate gives the same conclusion from the influence bound just derived \cite[Theorem~2.1, p.~5]{Wu}. Here its application requires identifying the two-site parent projectors in each matching sector and controlling the other sectors.
+
+\subsection{Cut response and physical projectors}
+Let the overlap have \(2\ell\) columns and height \(h\). On each of the \(h\) central bonds replace the doubled bond weight by
+\[
+ b_t(a,b)=(1-t)q^{-2}+tq^{-1}{\bf1}_{a=b},\qquad 0\leq t\leq1.
+\]
+At fixed outer labels \(\xi\), the diagonal entry of the boundary state is the partition function \(Z_R(\xi,t)>0\). In the ensemble with just the marked bond \(e\) reset to \(b_0\), put \(s_e=\mathbb E[q{\bf1}_{a=b}]\). Differentiating the individual bond factors and dividing by the positive \emph{full} partition function gives
+\begin{equation}\label{eq:log}
+ \partial_t\log Z_R(\xi,t)=\sum_{e\ {\rm cut}}\frac{s_e-1}{1-t+ts_e}.
+\end{equation}
+This expression includes \(t=1\). With all other variables fixed, at most six pair potentials act on the marked endpoints. Comparison with independent uniform labels gives \(e^{-6\beta}\le s_e\le e^{6\beta}\). The derivative of the summand with respect to \(s_e\) has magnitude at most \(e^{12\beta}<3\).
+
+For \(t<1\) regard the pair on each cut bond as a single variable with its own base weight. At \(t=1\) use its diagonal support, except on the reset bond. The conditional influence estimate above still holds. Condition on the variables outside the overlap and compare to the overlap with its two lateral boundaries fixed to a reference label, keeping the transverse labels unchanged. Under stationary coupled heat-bath updates a disagreement from a boundary at distance \(\ell\) has probability at most \(\sum_{k\geq\ell}\alpha^k\): iterate the one-step conditional influence matrix, whose \(k\)-th power has row sum at most \(\alpha^k\). Distance is measured in the interaction graph of the bond variables. A step changes the horizontal midpoint coordinate by at most one. Thus \(s_e\) changes by at most \(q\,4^{-\ell}/(1-1/4)\). By \eqref{eq:log} all four regions (the two children, overlap and union) admit the same reference response on the transverse labels, with relative error at most
+\[
+                         d=4qh\,4^{-\ell}.
+\]
+
+At \(t=0\) the boundary weight factors across the central cut. On the overlap ground space the additional constraints for the left and right children act on opposite sides; undoing the diagonal site filters identifies them with the corresponding extra Bell constraints. The transverse boundary labels are common free indices. Integrating the reference log response multiplies the cut metric by a positive factor on these indices. On each fixed transverse sector this leaves the two reference projectors commuting. Integrating the error gives the metric comparison of Section~\ref{s:rec}, hence \(\norm{P_{AB}P_{BC}-P_{ABC}}\leq d\). Interchange the two axes for the vertical estimate.
+
+\subsection{The rectangular recursion}
+Start with \(L_0=160\) sites per side, set \(L_j=\lfloor4L_{j-1}/3\rfloor\), \(W_j=2(10+j)\) and \(s_j=(2+\lfloor(j-1)/4\rfloor)^2\) for \(j\geq1\). In a split side of length \(L_{j-1}<n\leq L_j\), place the \(s_j\) overlaps in the common interval of two possible children of lengths at most \(L_{j-1}\). Its length is \(2L_{j-1}-n\). The condition \(3s_j(W_j+2)\leq2L_{j-1}\) leaves two spare columns per strip. It holds for \(j=1,\ldots,4\) by substitution. Across four steps its left side grows by at most \((9/4)(32/24)\), while \(L_{j+4}/L_j\geq(33/25)^4\) from the floor recursion. This proves packing and cofinality.
+
+At level \(j\) the overlap error is at most \(d_j=(5/4096)(1/3)^{j-1}\), using \(q\leq6,\ h\leq160(4/3)^j\). Apply Lemma~\ref{l:over} first along one axis and then along the other, bringing both child dimensions down to the preceding scale. Smaller dimensions require no split. The direct bound supplies \(g_0=3/4\) on the initial boxes. Since \(\sum d_j<1/10\), every finite product of \(1-d_j\) is at least \(9/10\). Each square \(k^2,\ k\geq2\), occurs four times among the \(s_j\). Using \(1/(1+1/k^2)\geq1-1/k^2\) and the telescoping product \(\prod_{k=2}^\infty(1-1/k^2)=1/2\), the gap is at least
+\[
+           \frac34\big[(9/10)(1/2)^4\big]^2=\frac{243}{102400}.
+\]
+This completes the boundary-response proof of Theorem~\ref{t:square}. The finite matrices are real symmetric, so passing to complex physical Hilbert spaces preserves their spectra.
+
+\section{The hexagonal AKLT model with open boundary}\label{s:hex}
+Work in triangular dual coordinates. For integers \(a\leq b,\ c\leq d\), put \(F=([a,b]\times[c,d])\cap\mathbb Z^2\) (both coordinates integral) and let \(Q_s=\{(i,j):\max(|i|,|j|,|i+j|)\leq s\}\). Select the faces in \(F+Q_{200}\). The region consists of all bonds incident to at least one vertex of a selected face, together with their endpoints. This is the open region constructed in \cite[App.~A]{K26}. The two spans are \(b-a\) and \(d-c\). Every site carries spin \(3/2\), including sites on the boundary. We use the normalization
+\[
+                H_F=\sum_{xy\text{ in the region}}P^{(3)}_{xy},
+\]
+where \(P^{(3)}_{xy}\) is the orthogonal projection onto pair spin three.
+
+\begin{theorem}\label{t:hex}
+For both spans at least \(406\), every positive eigenvalue of \(H_F\) is strictly greater than
+\[
+             g_{\rm hex}=2^{-(29+36\,4^N)},\qquad N=1{,}972{,}548{,}050.
+\]
+There exists an infinite-volume ground state obtained as a local ultralimit along an exhaustion by open volumes whose positive Hamiltonian in the Gelfand--Naimark--Segal (GNS) representation has no spectrum in \((0,g_*)\) for a constant \(g_*>g_{\rm hex}\) specified below.
+\end{theorem}
+
+\subsection{Boundary states and comparison on a strip}
+Represent each physical spin by homogeneous polynomials of degree three in two variables. For two sites the range of multiplication by \(u_xv_y-v_xu_y\) on the bidegree-\((2,2)\) space has dimension nine and is killed by identifying the two spinors. The identification maps onto the seven-dimensional spin-three space and is equivariant. Its kernel is therefore exactly \(\ker P^{(3)}_{xy}\). Distinct bonds give nonassociate irreducibles in the polynomial ring. Divisibility by each implies divisibility by their product. The remaining degree is \(3-\deg(x)\) at each site, giving exactly the image of the regional PEPS map. The selected-face vertices have degree three. An added endpoint has degree one: two distinct attachments would place two selected faces on opposite sides of a face incident to the endpoint, with that face as their midpoint, contradicting convexity of the six inequalities defining \(F+Q_{200}\). The two free virtual qubits at such a site give one symmetric spin-one boundary factor.
+
+On a central cut interpolate the doubled singlet bond by \((1-t)I/4+t|s\rangle\langle s|\), where \(s\) is the unit singlet. In the effective boundary coordinates the Gram matrix \(\rho_R(t)\) is positive definite: its coherent-state integral has almost everywhere positive scalar bond factors \(1-c_{xy}\,n_x\cdot n_y\), with \(c_{xy}=t\) on the cut and one elsewhere, multiplying a product resolution of the boundary identity. Use the relative norm \(\norm{X}_{\rho}=\norm{\rho^{-1/2}X\rho^{1/2}}\). We use the marked-heap estimate of \cite[Sec.~5.8 and App.~C, Eq.~(C.3)]{K26}. In its notation a rooted heap is a partially ordered collection of incompatible polymer occurrences with one minimal occurrence. Here the polymers are simple boundary-to-boundary paths and cycles. The sum of their rooted products, weighted by the number of cut bonds in the root and by \(\exp(\text{total length}/500)\), is at most \((7/10)|\mathcal C|\), with \(\mathcal C\) the cut. Specifically the path norm is bounded by \((5/6)3^{1-n}\) and the cycle norm by \(3^{1-n}\) at length \(n\). These are the weights to which the cited scalar estimate applies.
+
+For clarity we spell out how the length enters the physical comparison. In the expansion of \((\partial_t\rho_R)\rho_R^{-1}\) the root is differentiated, giving \(k_{\rm root}t^{k-1}\) in absolute value for \(k\geq1\) cut marks altogether. This follows by summing with alternating signs over subsets of the minimal occurrences in the product with the formal inverse. Keep the terms contained in the overlap with all boundary endpoints in the common central strip. These terms define the same operator \(K(t)\) on free boundary factors in all four regions. The scalar estimate gives absolute uniform convergence for this subseries and the remainder on each finite region. Multiplication of the response series by the finite Gram polynomial recovers its derivative, as in \cite[Sec.~5]{K26}.
+
+For a horizontal overlap of span \(W=4\ell\) write \(m\) for its central integral coordinate. At the two honeycomb vertex types take the horizontal coordinate to be \(q+1/3\) and \(q+2/3\). Each bond changes it by at most one. For fixed transverse index interval the set of horizontal face indices whose enlarged region contains a given bond is an integer interval: eliminate the transverse index in the six inequalities for the hexagon enlarged by the faces incident to the two endpoints. Consequently aligned overlapping rectangles give the required bond unions and intersections. The exclusive bonds on either side reach at most one horizontal unit into the original overlap at their respective ends. Thus every leaf within distance \(\ell\) of \(m\) has the same effective factor in all four regions. A discarded heap, being connected to a cut bond, has total length at least \(\ell-2\). Only bonds of type \(a(m,r)b(m-1,r)\) cross the cut. If the transverse span is \(h\), each end of its integer interval can be enlarged by at most 202 from the face enlargement, incident vertices and their stars. Hence \(|\mathcal C|\leq h+405\). Interchanging coordinates gives the vertical comparison.
+
+It follows that the error between the relative derivative and \(K(t)\), in the relative norm, is at most \(d_0=(7/10)|\mathcal C|\exp[-(\ell-2)/500]\). Solve \(Y'=KY/2,\ Y(0)=I\). The derivative of \(Y^{-1}\rho_R Y^{-*}\) lies between plus and minus \(d_0\) times that matrix, by taking the Hermitian part of the relative error. Integration compares the final metric to \(Y(1)\rho_R(0)Y(1)^*\) within factors \(e^{\pm d_0}\). At \(t=0\) the cut separates two factors. After removing the overlap singlet polynomial, the extra divisibility constraints for the two children act on opposite sides and are free on the central boundary factors. The common congruence preserves this commuting-projector comparison. See also \cite[App.~A.4, Lemma~A.2]{K26}. The metric argument of Section~\ref{s:rec} and \((7/10)e^{2/500}<1\) give
+\begin{equation}\label{eq:sun}
+             \norm{P_{AB}P_{BC}-P_{ABC}}\leq(h+405)e^{-W/2000}.
+\end{equation}
+
+\subsection{Scales and the initial gap}
+Use \(L_0=31000\), \(W_j=2000(13+j)\) and \(s_j=1\) for \(1\leq j\leq10\). Thereafter use \(s_j=(2+\lfloor(j-11)/4\rfloor)^2\). Set \(D_j=s_j(W_j+500)\) and
+\[
+ L_j=\min\{\lfloor4L_{j-1}/3\rfloor,\ 2L_{j-1}-D_j\}.
+\]
+For a span \(L_{j-1}<n\leq L_j\) place the strips in \([n-L_{j-1},L_{j-1}]\). Their separation of 500 exceeds the combined halo of two strips, so their duplicated bond sets are disjoint. Both children have span at least \(W_j\geq406\) and at most \(L_{j-1}\). For reproducibility the full finite check for the initial steps is the following integer loop (all indices inclusive).
+\begin{quote}\small\ttfamily
+L = 31000\\
+for j = 1,...,20:\\
+\hspace*{1em}compute s, W, D by the formulas above\\
+\hspace*{1em}if j >= 17: check 3*D <= 2*L\\
+\hspace*{1em}U = min(floor(4*L/3), 2*L-D)\\
+\hspace*{1em}check L < U and U+D <= 2*L; set L = U
+\end{quote}
+For \(j\geq17\), \(D_{j+4}/D_j\leq(9/4)(68500/60500)<(13/10)^4\). Once \(3D_j\leq2L_{j-1}\) the floor branch applies and increases \(L\) by a factor at least \(13/10\). Induction in blocks of four gives cofinality. In \eqref{eq:sun} each level has error at most \(d_j=31405(4/3)^j(3/8)^{13+j}\), since \(e^{-1}<3/8\). Here \(d_1<1/20\) and \(d_{j+1}=d_j/2\). The two axes of Lemma~\ref{l:over} retain together at least \(p=[(9/10)2^{-10}(1/2)^4]^2>2^{-29}\) of the initial gap.
+
+For initial spans at most \(31000\), each of the two vertex types lies in an integer box of at most \((31000+405)^2\) points. This gives at most \(N\) physical sites. In the degree-three monomial basis the entries of the bond projection at total down-spin count \(k\) are the weights \(\binom3r\binom3{k-r}/\binom6k\) for admissible allocations \(r\). Symmetrizing six spinors gives this formula. For \(0\leq k\leq6\) every reduced denominator divides 20. Thus \(20H_F\) has integer characteristic polynomial and nonnegative real spectrum. The absolute value of its lowest nonzero coefficient is the product of its positive eigenvalues, at least one. There are at most \(4^N\) of them and each is at most \(30N\), since there are at most \(3N/2\) unit bond terms. Dividing the resulting lower bound for the smallest by 20 gives \(\gap H_F\geq(30N)^{-4^N}\) at the initial scale. The previous recursion proves the common margin
+\begin{equation}\label{eq:margin}
+                      g_*=2^{-29}(30N)^{-4^N}>g_{\rm hex},
+\end{equation}
+using \(30N<2^{36}\).
+
+\subsection{An infinite-volume ground state}
+Take a cofinal exhaustion by these open regions and normalized finite-volume ground states. A local ultralimit gives a state \(\omega\) annihilating each bond projection. On vectors \(v=\pi_\omega(A)\Omega_\omega\) with local \(A\), define \(Tv\) by the sum of the commutators of the incident interactions with \(A\) acting on \(\Omega_\omega\). Equivalently it is the action of the finite positive sum of all terms touching the support. Terms outside it annihilate the vector. Enlarging to a common support gives well-definedness, symmetry and positivity on the local domain. In a volume containing that neighborhood apply \(H_F^2\geq g_*H_F\) to the finite-volume vector obtained from \(A\). The two expectations are evaluations of fixed local observables for all sufficiently large volumes. Their limits give \(\norm{Tv}^2\geq g_*\langle v,Tv\rangle\).
+
+For support of size \(r\geq1\), nested commutators give \(\norm{T^kv}\leq6^kr(r+1)\cdots(r+k-1)\norm{A}\): at each step of a single term at most three bonds per occupied site touch the support, a commutator costs at most two in norm, and each bond adds at most one site. To see that the local domain is a core, let \(S\) be the Friedrichs extension and \(y\) be orthogonal to the range of \(1+T\). Then \(\langle y,S^kv\rangle=(-1)^k\langle y,v\rangle\). The growth bound gives a convergent exponential series near zero. By the spectral calculus, \(\langle y,e^{-tS}v\rangle=e^t\langle y,v\rangle\) for small positive \(t\), hence for every \(t>0\) by real analyticity. The left side is bounded and thus \(y\) is orthogonal to all local vectors. The range of \(1+T\) is dense. Positivity makes the range of \(1+\overline T\) closed. This identifies \(\overline T=S\). Passing the inequality to the graph closure and testing on spectral projections excludes \((0,g_*)\), proving Theorem~\ref{t:hex}.
+
+\begin{corollary}
+For either named square-lattice model, fix one set of couplings on the infinite lattice with the bound of Theorem~\ref{t:square}. There is a local limit of finite open-volume ground states whose GNS Hamiltonian has no spectrum in \((0,3/4)\).
+\end{corollary}
+\begin{proof}
+Restrict the same couplings to an exhaustion by rectangles. Each term is a two-site orthogonal projection and the degree is four. Apply the preceding local-domain argument with \(3/4\) from the heat-bath estimate and commutator growth bounded by \(8^k r(r+1)\cdots(r+k-1)\norm{A}\).
+\end{proof}
+
+\section{Discussion}
+The direct square-lattice estimate gives a stronger constant than the rectangular recursion for the same couplings. The latter calculation tests the boundary-response argument on two explicit PEPS tensors. On the hexagonal lattice the main loss comes from bounding the first positive eigenvalue on a box by its full Hilbert-space dimension. The constant in \eqref{eq:margin} quantifies uniform positivity on the stated open regions. It gives little information about the numerical size of the physical gap. The periodic geometries in \cite{PW,LSW} and Appendix~\ref{s:torus} involve different finite-volume operators.
+
+\appendix
+\section{A conditional periodic comparison}\label{s:torus}
+On a hexagonal torus assume both dual periods are multiples of three and at least twelve. Color faces by \(q+2r\bmod3\). The zero-color rings partition the physical sites, and their connecting bonds form a triangular lattice of rings. For such a bond \(e=ij\), let \(Q_e\) project onto the orthogonal complement of the two-ring ground space, let \(h_i\) sum the six terms of ring \(i\), and \(h_e\) be the connecting bond term. Put \(K_\tau=\sum_{e\in\tau}Q_e\) on each elementary triangle. Port distance counts edges along the shorter arc of the shared six-site ring between its two attachment sites.
+
+\begin{lemma}\label{l:period}
+Suppose \((h_i+h_j)/6+h_e\geq(239/10000)Q_e\), \(K_\tau^2\geq(3/4)K_\tau\), and the cosines of the Friedrichs angles between the two regional ground spaces sharing a ring at port distances two and three are at most \(13/200\) and \(9/200\), respectively. Then the finite-volume gap is at least \(717/200000\).
+\end{lemma}
+\begin{proof}
+Set \(K=\sum Q_e\). Counting bonds gives \(H\geq(239/10000)K\) with equal kernels by the regional constraint characterization. In \(K^2\) disjoint pairs commute and have nonnegative anticommutator. Adjacent ports at distance one occur in one triangle per pair. Each edge belongs to two triangles. Their total contribution is at least \(-2(1-3/4)K\). For each remaining overlapping pair the two-projection decomposition bounds the anticommutator below by minus its nontrivial cosine times the sum of the two projections. Each edge sees four distance-two and two distance-three neighbors. Thus \(K^2\geq[1-2(1-3/4)-4(13/200)-2(9/200)]K=(3/20)K\). Multiply the two lower bounds.
+\end{proof}
+The accompanying files contain the earlier numerical certificates and their arithmetic assumptions, and identify the pending Lean kernel audit of the last assembly. Independent verification requires matching the local matrices to the physical projectors, including reflection signs and common-space dimensions. Multiplying the two numerical bounds establishes the conclusion only after the local hypotheses have been verified. Pomata and Wei report a periodic lower bound of approximately \(0.00255033\) with a numerical accuracy discussion \cite[Secs.~IV--V]{PW}. Lemm, Sandvik and Wang give a finite-size criterion and evaluate its input using DMRG \cite[Eqs.~(4), (7)]{LSW}. Neither value is an input to Lemma~\ref{l:period}.
+
+\begin{thebibliography}{9}
+\bibitem{KL} M. J. Kastoryano and A. Lucia, \emph{Divide and conquer method for proving gaps of frustration free Hamiltonians}. \href{https://arxiv.org/pdf/1705.09491v2}{arXiv:1705.09491v2}.
+\bibitem{KLP} M. J. Kastoryano, A. Lucia and D. P\'erez-Garc\'ia, \emph{Locality at the boundary implies gap in the bulk for 2D PEPS}. \href{https://arxiv.org/pdf/1709.07691v2}{arXiv:1709.07691v2}.
+\bibitem{K26} M. J. Kastoryano, \emph{Spectral Gap of the Hexagonal AKLT Model via Boundary-State Factorization}. \href{https://arxiv.org/pdf/2609.27993v1}{arXiv:2609.27993v1}.
+\bibitem{VWPC} F. Verstraete, M. M. Wolf, D. P\'erez-Garc\'ia and J. I. Cirac, \emph{Criticality, the area law, and the computational power of PEPS}. \href{https://arxiv.org/pdf/quant-ph/0601075v2}{arXiv:quant-ph/0601075v2}.
+\bibitem{PW} N. Pomata and T.-C. Wei, \emph{Demonstrating the AKLT spectral gap on 2D degree-3 lattices}. \href{https://arxiv.org/pdf/1911.01410v2}{arXiv:1911.01410v2}.
+\bibitem{LSW} M. Lemm, A. W. Sandvik and L. Wang, \emph{Existence of a Spectral Gap in the Affleck-Kennedy-Lieb-Tasaki Model on the Hexagonal Lattice}. \href{https://arxiv.org/pdf/1910.11810v2}{arXiv:1910.11810v2}.
+\bibitem{Wu} L. Wu, \emph{Poincar\'e and transportation inequalities for Gibbs measures under the Dobrushin uniqueness condition}. Ann. Probab. 34 (2006), 1960--1989. \href{https://arxiv.org/pdf/math/0611635v1}{arXiv:math/0611635v1}.
+\end{thebibliography}
+
+\section*{Contributions and review}
+Daegeon Kang coordinated the project, set the verification priorities and requested cross-checks. Codex developed the proof arguments and Lean sources, implemented the numerical checks, and drafted and translated the manuscript. Web ChatGPT rederived the square-lattice estimate, constructed a separate spin-projector check, and replayed the isolated-ring and weighted two-ring certificates. Independent expert peer review and a full clean Lean audit remain open.
+\end{document}
