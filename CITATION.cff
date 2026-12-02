@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Credit Daegeon Kang as project coordinator. See CONTRIBUTIONS.md for the mathematical, formalization, drafting and review roles of Codex and Web ChatGPT."
+title: "Explicit spectral gap bounds from PEPS boundary response: Square-lattice edge models and the hexagonal AKLT model"
+authors:
+  - family-names: Kang
+    given-names: Daegeon
+version: "2026-12-02-review.1"
